@@ -1,0 +1,20 @@
+- [Introduction](./)
+- [Getting started](./GettingStarted)
+  - Frontend bootstrap
+  - Backend bootstrap
+- Frontend development
+  - Layout
+  - Theming
+  - Querying for data
+    - Default connectors
+    - Refresh / Update
+    - Pagination
+- Backend development
+  - Stock resolvers
+  - Customer GraphQL schema
+- [Authentication](./Authentication)
+  - [Staff authentication](./Authentication#staff-authentication)
+  - [ServiceAccount authentication](./Authentication#service-account-authentication)
+  - [Frontend sign in](./Authentication#implementing-frontend-sign-in-process)
+  - [API authentication](./Authentication#protecting-apisstores)
+
